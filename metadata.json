@@ -1,0 +1,6 @@
+{
+  "name": "Quiz Master Bot – Smart AI Quiz Assistant",
+  "description": "AI-powered educational quiz generator, interactive voice-enabled study assistant, and learning analytics dashboard.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
